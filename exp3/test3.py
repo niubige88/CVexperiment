@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""实验三：图像关键点检测及图像拼接
-运行环境：conda 环境 cvexp。
-功能：SIFT 特征检测 -> FLANN 匹配 -> Lowe 比率测试 -> RANSAC 单应性估计 -> 透视变换拼接，
-并额外完成图像尺寸不匹配与亮度差异两种不规则条件下的拼接对比实验。
-"""
 import os
 import json
 import cv2
@@ -13,9 +7,8 @@ IMG_DIR = '.'
 OUT_DIR = 'images'
 os.makedirs(OUT_DIR, exist_ok=True)
 
-# ---------- 工具函数 ----------
 def sift_match(gray_a, gray_b, ratio=0.7, trees=5, checks=50):
-    """提取 SIFT 特征并用 FLANN + Lowe's ratio test 完成匹配。"""
+
     sift = cv2.SIFT_create()
     kp_a, des_a = sift.detectAndCompute(gray_a, None)
     kp_b, des_b = sift.detectAndCompute(gray_b, None)
@@ -46,7 +39,7 @@ def estimate_homography(kp_a, kp_b, good_matches, ransac_thresh=5.0):
 
 
 def warp_and_stitch(img_a, img_b, H, white_border=False):
-    """将 B 变换到 A 的坐标系并拼接，返回结果及变换后 B 的四角坐标。"""
+
     h_a, w_a = img_a.shape[:2]
     h_b, w_b = img_b.shape[:2]
     pts = np.float32([[0, 0], [0, h_b], [w_b, h_b], [w_b, 0]]).reshape(-1, 1, 2)
