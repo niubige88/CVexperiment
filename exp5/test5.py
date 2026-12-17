@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""实验五：基于卷积神经网络的 MNIST 手写数字识别
-运行环境：conda 环境 cvexp（PyTorch + CUDA）。
-在经典 LeNet-5 结构基础上使用 Sigmoid 激活和平均池化，
-完成训练并保存损失/准确率曲线、特征图和混淆矩阵。
-"""
 import os
 os.environ['KMP_DUPLICATE_LIB_OK'] = 'True'
 import json
