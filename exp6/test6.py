@@ -1,8 +1,3 @@
-# -*- coding: utf-8 -*-
-"""实验六：Inception-v3 迁移学习实现 Fashion-MNIST 分类
-运行环境：conda 环境 cvexp（PyTorch + CUDA）。
-加载在 ImageNet 上预训练的 Inception-v3，冻结卷积骨干，仅训练末端分类头。
-"""
 import os
 import json
 import time
