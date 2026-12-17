@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""实验七：ResNet-18 残差网络与迁移学习
-运行环境：conda 环境 cvexp（PyTorch + CUDA）。
-（1）加载 ImageNet 预训练 ResNet-18，在 Fashion-MNIST 的 1/5 子集上训练并测试，
-     绘制损失/准确率曲线和混淆矩阵；
-（2）在 1/10 子集上对比“使用预训练权重”和“不使用预训练权重”的训练过程。
-"""
 import os
 import json
 import time
