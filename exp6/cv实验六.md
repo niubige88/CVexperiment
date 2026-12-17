@@ -4,7 +4,6 @@
 
 > **文件说明**
 > 本实验的代码在 `test6.py` 文件中，
-> 实验数据为 `data/FashionMNIST` 文件夹中的 Fashion-MNIST 数据集，
 > 实验运行结果和可视化图像保存在 `images` 文件夹中。
 
 ## 一、实验目的
