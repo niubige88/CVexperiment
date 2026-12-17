@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""实验四：基于多层感知机的 MNIST 手写数字识别
-运行环境：conda 环境 cvexp（PyTorch + CUDA）。
-本脚本依次训练基础 MLP 与改进 MLP（BatchNorm + GELU + Dropout），
-保存测试损失/准确率曲线、混淆矩阵和错分样本可视化结果。
-"""
 import os
 import json
 import time
