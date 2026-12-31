@@ -10,7 +10,6 @@
 
 理解自编码器（Autoencoder）的基本结构和无监督学习思想，掌握编码器、解码器和瓶颈层的设计方法；基于全连接神经网络构建 784→128→64→128→784 的自编码器，在 MNIST 手写数字数据集上以重建误差为优化目标进行训练，学习图像的低维潜在表示；通过重建结果、训练损失曲线、测试集 MSE/PSNR 和潜在空间可视化，分析自编码器的数据压缩能力、重建质量与特征学习效果。
 
-**实验环境**：Windows 11，NVIDIA GeForce RTX 4060 Laptop GPU（8 GB 显存），conda 环境 `cvexp`，Python 3.10.22，PyTorch 2.6.0+cu124，torchvision 0.21.0+cu124，CUDA 12.4 运行时，NumPy 2.2.5，Matplotlib 3.10.9，scikit-learn 1.7.1。
 
 ## 二、实验内容
 
